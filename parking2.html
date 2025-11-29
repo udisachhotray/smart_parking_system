@@ -91,7 +91,7 @@
 <script>
 function updateSlots() {
 
-    fetch("https://iot.roboninja.in/index.php?action=read&UID=UC11&DISTANCE")
+    fetch("https://iot.roboninja.in/index.php?action=read&UID=UC11&distance")
     .then(res => res.json())
     .then(data => {
         let d1 = data.D1;
@@ -133,3 +133,4 @@ setInterval(updateSlots, 2000);
 
 </body>
 </html>
+
